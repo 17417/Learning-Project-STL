@@ -1,9 +1,9 @@
 # STL序列容器
 - [x]迭代器用法详解
-- [ ]array序列式容器
-- [ ] array随机访问迭代器
-- [ ] array访问容器的方式
-- [ ] vector容器用法
+- [x]array序列式容器
+- [x] array随机访问迭代器
+- [x] array访问容器的方式
+- [x] vector容器用法
 - [ ] vector容器的迭代器用法
 - [ ] vector访问容器的方式
 - [ ] vector容器添加元素
