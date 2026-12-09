@@ -3,22 +3,20 @@
 #include<array>
 int main(void){
     using namespace std;
-    array<int,4> values;
-    for(size_t i = 0;i < values.size(); i++){
-        cout<<values.at(i)<<",";
+    array<int,5> values;
+    int h = 1;
+    auto first = values.begin();
+    auto last = values.end();
+    //初始化容器
+    while(first != last){
+        *first = h;
+        ++first;
+        h++;
     }
-    cout<<endl;
-    for(size_t i = 0; i < values.size(); i++){
-        cin>>values.at(i);
+
+    first = values.begin();
+    while(first != last){
+        cout<<*first<<" ";
+        ++first;
     }
-    cout<<"起始元素是："<<*values.begin()<<endl;
-    cout<<"结束元素是："<<*values.rbegin()<<endl;
-    cout<<"结束元素后面一个是："<<*values.end()<<endl;
-    if(!values.empty()){
-        cout<<"该容器不为空"<<endl;
-    }
-    int n;
-    cout<<"请输入要查找元素的下标"<<endl;
-    cin>>n;
-    cout<<values.at(n);
 }
