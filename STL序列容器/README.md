@@ -4,7 +4,7 @@
 - [x] array随机访问迭代器
 - [x] array访问容器的方式
 - [x] vector容器用法
-- [ ] vector容器的迭代器用法
+- [x] vector容器的迭代器用法
 - [ ] vector访问容器的方式
 - [ ] vector容器添加元素
 - [ ] vector容器插入元素
