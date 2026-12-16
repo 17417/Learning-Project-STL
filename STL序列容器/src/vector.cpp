@@ -3,11 +3,17 @@
 
 int main(void){
     using namespace std;
-    vector<int>values;
-    int val = 1;
-    for(auto first = values.begin(); first < values.end(); first++){
-        *first = val;
-        cout<<*first;
-    }
+    vector<int>values{1,2,3};
+    cout<<"values容器的首个元素位置"<<values.data()<<endl;
+    auto first = values.begin();
+    auto end = values.end();
+    //试着增加value的容量
+    values.reserve(20);
+    cout<<"values容器的首个元素位置"<<values.data()<<endl;
+    //下面的代码运行了会报错
+    //while(first != end) {
+    //    cout<<*first;
+    //    ++first;
+    //}
     return 0;
 }
