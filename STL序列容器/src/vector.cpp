@@ -3,16 +3,12 @@
 
 int main(void){
     using namespace std;
-    vector<char> value;
-    value.push_back('S');
-    value.push_back('T');
-    value.push_back('L');
-    printf("元素个数为：%d\n", value.size());
-    for(auto i = value.begin(); i < value.end(); i++){
-        cout<<*i<<" ";
+    vector<int>values{1,2,3,4,5};
+    auto first = values.begin();
+    auto end = values.end();
+    while(first != end){
+        cout << *first << " ";
+        ++first;
     }
-    cout<<endl;
-    value.insert(value.begin(),'C');
-    cout<<"The beginning of this vector is " << value.at(0);
     return 0;
 }
