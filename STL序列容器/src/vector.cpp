@@ -10,10 +10,11 @@ int main(void){
     //试着增加value的容量
     values.reserve(20);
     cout<<"values容器的首个元素位置"<<values.data()<<endl;
-    //下面的代码运行了会报错
-    //while(first != end) {
-    //    cout<<*first;
-    //    ++first;
-    //}
+    first = values.begin();
+    end = values.end();
+    while(first != end){
+        cout << *first;
+        ++first;
+    }
     return 0;
 }
