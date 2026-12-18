@@ -16,5 +16,15 @@ int main(void){
         cout << *first;
         ++first;
     }
+    cout<<endl<<values.front()<<" "<<values.back()<<endl;
+    values.front() = 0;
+    values.back() = 4;
+    cout<<values.front()<<" "<<values.back()<<endl;
+    cout<<values.at(0)<<endl;
+    cout<<(values.data() + 1)<< endl;
+    for(int i = 0; i < values.size(); i++){
+        cout << values.at(i)<<" ";
+    }
+    cout<<endl;
     return 0;
 }
