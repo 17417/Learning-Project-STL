@@ -23,4 +23,10 @@ int main(void){
         cout<<*first<<" ";
         ++first;
     }
+    cout << endl;
+    for(int i = 0; i < values.size(); i++){
+        cout << values.at(i) << " ";
+    }
+    cout << endl;
+    return 0;
 }
