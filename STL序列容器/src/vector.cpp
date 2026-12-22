@@ -22,7 +22,18 @@ int main(void){
     cout<<values.front()<<" "<<values.back()<<endl;
     cout<<values.at(0)<<endl;
     cout<<(values.data() + 1)<< endl;
-    for(int i = 0; i < values.size(); i++){
+    for(size_t i = 0; i < values.size(); i++){
+        cout << values.at(i)<<" ";
+    }
+    cout<<endl;
+
+    values.push_back(6);
+    for(size_t i = 0; i < values.size(); i++){
+        cout << values.at(i)<<" ";
+    }
+    cout<<endl;
+    values.emplace_back(7);
+    for(size_t i = 0; i < values.size(); i++){
         cout << values.at(i)<<" ";
     }
     cout<<endl;
